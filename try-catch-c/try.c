@@ -47,4 +47,4 @@ void INTERNAL_pop_jmpbuf_stack() {
     free(stack_top);
     stack_top = under;
 }
-jmp_buf* INTERNAL_peak_jmpbuf_stack() { return &stack_top->val; }
+jmp_buf* INTERNAL_peek_jmpbuf_stack() { return &stack_top->val; }
